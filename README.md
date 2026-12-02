@@ -95,6 +95,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3838-weighted-word-mapping](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3898-find-the-degree-of-each-vertex](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -144,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1267-count-servers-that-communicate](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -712,6 +714,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0547-number-of-provinces/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
