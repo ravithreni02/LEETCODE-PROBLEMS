@@ -176,6 +176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0069-sqrtx](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0070-climbing-stairs/) | Easy |
 | [0204-count-primes](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0204-count-primes/) | Medium |
+| [0319-bulb-switcher](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0486-predict-the-winner/) | Medium |
@@ -437,6 +438,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/ravithreni02/LEETCODE-PROBLEMS/tree/main/1025-divisor-game/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
